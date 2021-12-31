@@ -78,7 +78,7 @@ $ docker-compose up #--build
 - [Understand Microservices Communication](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/communication.md)
 - [Video Demonstration](https://user-images.githubusercontent.com/87794374/147342616-5b38b414-fda5-4c11-8ebc-40ebcb59cc5b.mp4)
 
-## Contributing to this project
+# Contributing to this project
 
 Contributions are welcome from anyone and everyone. We encourage you to review the [guiding principles for contributing](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/contribution.md)
 
@@ -98,7 +98,7 @@ Contributions are welcome from anyone and everyone. We encourage you to review t
 - [Clean Docker Images](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/miscellaneous/clean-docker.md)
 - [Installation Pretteri, Husky & Lint](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/miscellaneous/installation-pretteri-husky-lint.md)
 
-## Stay in touch
+# Stay in touch
 
 * Website - [https://www.neosofttech.com/](https://www.neosofttech.com/)
 * Twitter - [@neosofttech](https://twitter.com/neosofttech)
