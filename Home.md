@@ -68,14 +68,14 @@ $ docker-compose up #--build
 ![Docker-compose-up](https://user-images.githubusercontent.com/87708447/147568333-c7ea461b-05b2-43fc-92af-4090aadb3b44.png)
 
 ## Microservices
-- [Tenant Registration Service](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/microservices/tenant-registration.md)
-- [Tenant Master Service](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/microservices/tenant-master-service.md)
-- [Tenant Provisioning Service](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/microservices/tenant-provisioning.md)
-- [Tenant Configuration Service](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/microservices/tenant-config-service.md)
+- [Tenant Registration Service](https://github.com/NeoSOFT-Technologies/node-rest/wiki/Tenant-Registration-Microservice)
+- [Tenant Master Service](https://github.com/NeoSOFT-Technologies/node-rest/wiki/Tenant-Master-Microservice)
+- [Tenant Provisioning Service](https://github.com/NeoSOFT-Technologies/node-rest/wiki/Tenant-Provisioning-Microservice)
+- [Tenant Configuration Service](https://github.com/NeoSOFT-Technologies/node-rest/wiki/Tenant-Config-Microservice)
 
 ## Consuming Microservices
-- [API Gateway](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/api-gateway.md)
-- [Understand Microservices Communication](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/communication.md)
+- [API Gateway](https://github.com/NeoSOFT-Technologies/node-rest/wiki/API-Gateway)
+- [Understand Microservices Communication](https://github.com/NeoSOFT-Technologies/node-rest/wiki/Microservices-Communication)
 - [Video Demonstration](https://user-images.githubusercontent.com/87794374/147342616-5b38b414-fda5-4c11-8ebc-40ebcb59cc5b.mp4)
 
 # Contributing to this project
