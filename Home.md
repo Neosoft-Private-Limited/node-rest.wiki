@@ -70,11 +70,11 @@ $ docker-compose up #--build
 
 # Contributing to this project
 
-Contributions are welcome from anyone and everyone. We encourage you to review the [guiding principles for contributing](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/contribution.md)
+Contributions are welcome from anyone and everyone. We encourage you to review the [guiding principles for contributing](https://github.com/NeoSOFT-Technologies/node-rest/blob/main/wiki/docs/contribution.md)
 
-* [Bug reports](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/contribution/bug-reports.md)
-* [Feature requests](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/contribution/feature-requests.md)
-* [Pull requests](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/contribution/pull-requests.md)
+* [Bug reports](https://github.com/NeoSOFT-Technologies/node-rest/blob/main/wiki/docs/contribution/bug-reports.md)
+* [Feature requests](https://github.com/NeoSOFT-Technologies/node-rest/blob/main/wiki/docs/contribution/feature-requests.md)
+* [Pull requests](https://github.com/NeoSOFT-Technologies/node-rest/blob/main/wiki/docs/contribution/pull-requests.md)
 
 ## Issues/Discussions
 
@@ -84,9 +84,9 @@ Contributions are welcome from anyone and everyone. We encourage you to review t
 
 ## Miscellaneous
 
-- [Git commits](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/miscellaneous/git-commits.md)
-- [Clean Docker Images](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/miscellaneous/clean-docker.md)
-- [Installation Pretteri, Husky & Lint](https://github.com/NeoSOFT-Technologies/node-rest/blob/dev/wiki/docs/miscellaneous/installation-pretteri-husky-lint.md)
+- [Git commits](https://github.com/NeoSOFT-Technologies/node-rest/blob/main/wiki/docs/miscellaneous/git-commits.md)
+- [Clean Docker Images](https://github.com/NeoSOFT-Technologies/node-rest/blob/main/wiki/docs/miscellaneous/clean-docker.md)
+- [Installation Prettier, Husky & Lint](https://github.com/NeoSOFT-Technologies/node-rest/blob/main/wiki/docs/miscellaneous/installation-prettier-husky-lint.md)
 
 # Stay in touch
 
