@@ -64,7 +64,7 @@ $ docker-compose up #--build
 - [Tenant Configuration Service](https://github.com/NeoSOFT-Technologies/node-rest/wiki/Tenant-Config-Microservice)
 
 ## Consuming Microservices
-- [API Gateway](https://github.com/NeoSOFT-Technologies/node-rest/wiki/API-Gateway)
+- [Multitenancy Rest Service](https://github.com/NeoSOFT-Technologies/node-rest/wiki/Multitenancy-Rest-Service)
 - [Understand Microservices Communication](https://github.com/NeoSOFT-Technologies/node-rest/wiki/Microservices-Communication)
 - [Video Demonstration](https://user-images.githubusercontent.com/87794374/147342616-5b38b414-fda5-4c11-8ebc-40ebcb59cc5b.mp4)
 
